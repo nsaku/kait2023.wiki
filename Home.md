@@ -64,7 +64,8 @@ TODO: [第１３－１５回　補足、発表会（PDF）](https://github.com/n
 
 ## 統計サイト
 
-[厚生労働省](https://www.mhlw.go.jp/toukei_hakusho/toukei/)<br/>
+[厚生労働省](https://www.mhlw.go.jp/toukei_hakusho/toukei/)   
+[人口動態調査(pdf)](https://www.mhlw.go.jp/toukei/list/dl/81-1a2.pdf)<br/>
 [政府統計](https://www.e-stat.go.jp/)<br/>
 [都道府県別統計とランキングで見る県民性](https://todo-ran.com/)<br/>
 [FAO](http://www.fao.org/home/en/)<br/>
