@@ -9,48 +9,49 @@
 
 ### 補足資料
 
-TODO: [Googleアカウントとアンケートの作り方（PDF）](https://github.com/nsaku/kait2022/raw/main/220802_sup_google_enquete.pdf)<br/>
-TODO: [Excelの基本操作（PDF）](https://github.com/nsaku/kait2022/raw/main/220802_sup_excel_basic_use.pdf)<br/>
-TODO: [Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2022/raw/main/220802_sup_paiza_python.pdf)<br/>
+[Googleアカウントとアンケートの作り方（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_google_enquete.pdf)<br/>
+[Excelの基本操作（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_basic_use.pdf)<br/>
+[Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_scatter.pdf)<br/>
+[Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_paiza_python.pdf)<br/>
 
 ### データ
 
-TODO: [身長データ(要PW)](https://github.com/nsaku/kait2022/raw/main/220802_data_shincho.zip)<br/>
-TODO: [身長データ、基本統計量を計算したもの(要PW)](https://github.com/nsaku/kait2022/raw/main/220802_data_shincho2.zip)<br/>
-TODO: [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2022/raw/main/220802_data_toukei_image.zip)<br/>
+<!-- [身長データ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho.zip)<br/> -->
+<!-- [身長データ、基本統計量を計算したもの(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho2.zip)<br/> -->
+<!-- [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_toukei_image.zip)<br/> -->
 
 ## 2日目 (8月2日）：検定のこれだけは
 
-TODO: [第５回　区間推定、分布とその使い方（PDF）](https://github.com/nsaku/kait2022/raw/main/220803_lecture5.pdf)<br/>
-TODO: [第６回　t検定（PDF）](https://github.com/nsaku/kait2022/raw/main/220803_lecture6.pdf)<br/>
-TODO: [第７－８回　検定で注意すること、自習（PDF）](https://github.com/nsaku/kait2022/raw/main/220803_lecture7-8.pdf)<br/>
+[第５回　区間推定、分布とその使い方（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture5.pdf)<br/>
+[第６回　t検定（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture6.pdf)<br/>
+[第７－８回　検定で注意すること、自習（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture7_8.pdf)<br/>
 
 ### 資料
 
-TODO: [Excelで分布を描く（PDF）](https://github.com/nsaku/kait2022/raw/main/220803_sup_excel_dist.pdf)<br/>
-<!-- [身長データの基本統計量のExcel計算例（要PW）](https://github.com/nsaku/kait2022/raw/main/220803_data_shincho_kihon.zip)<br/> -->
-TODO: [検定・分布のExcel計算例（Excel）](https://github.com/nsaku/kait2022/raw/main/220803_kentei_bunpu.xlsx)<br/>
+[Excelで分布を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_sup_excel_dist.pdf)<br/>
+<!-- [身長データの基本統計量のExcel計算例（要PW）](https://github.com/nsaku/kait2023/raw/main/230802_data_shincho_kihon.zip)<br/> -->
+[検定・分布のExcel計算例（Excel）](https://github.com/nsaku/kait2023/raw/main/230802_kentei_bunpu.xlsx)<br/>
 
 ## 3日目 (8月3日）：分散分析と多変量解析の雰囲気
 
-TODO: [第９－１２回　分散分析、相関、主成分分析、他の多変量解析（PDF）](https://github.com/nsaku/kait2022/raw/main/220804_lecture9-12.pdf)<br/>
+[第９－１２回　分散分析、相関、主成分分析、他の多変量解析（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_lecture9-12.pdf)<br/>
 
 ### 資料
 
-TODO: [分散分析計算用Excel（Excel）](https://github.com/nsaku/kait2022/raw/main/220804_anova.xlsx)<br/>
-TODO: [Excelで都道府県ランキングのデータを加工する（PDF）](https://github.com/nsaku/kait2022/raw/main/220804_sup_todoran_format.pdf)<br/>
-TODO: [Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算（Excel）](https://github.com/nsaku/kait2022/raw/main/220804_todoran.xlsx)<br/>
+[分散分析計算用Excel（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_anova.xlsx)<br/>
+[Excelで都道府県ランキングのデータを加工する（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_todoran_format.pdf)<br/>
+[Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_todoran.xlsx)<br/>
 
-TODO: [お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも](https://github.com/nsaku/kait2022/raw/main/220804_okonomi.zip)<br/>
-TODO: [（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2022/raw/main/220804_sup_metaboanalyst.pdf)<br/>
+<!-- [お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも] (https://github.com/nsaku/kait2023/raw/main/230803_okonomi.zip)<br/> -->
+[（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_metaboanalyst.pdf)<br/>
 <!-- [複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2022/raw/master/220804_convert.zip)<br/> -->
 
 
 ## 4日目 (8月4日）：補足、発表会
 
-TODO: [第１３－１５回　補足、発表会（PDF）](https://github.com/nsaku/kait2022/raw/main/220805_lecture13-15.pdf)<br/>
+[第１３－１５回　補足、発表会（PDF）](https://github.com/nsaku/kait2023/raw/main/230804_lecture13-15.pdf)<br/>
 
-お疲れさまでした！<br/>
+<!-- お疲れさまでした！<br/> -->
 
 <!-- [各班の発表会スライド（zipファイル15.3 MB、要PW）](https://github.com/nsaku/kait2022/raw/main/220805_happyoukai.zip)<br/> -->
 
