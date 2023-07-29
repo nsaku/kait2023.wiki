@@ -2,9 +2,9 @@
 
 ## 1日目（8月1日）：データの見える化
 
-TODO: [第１回　ガイダンス、データの見える化（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture1.pdf)<br/>
-TODO: [第２回　統計の基本と用語（PDF）](https://github.com/nsaku/kait2022/raw/main/230801_lecture2.pdf)<br/>
-TODO: [第３－４回　プログラミングの基礎、自習（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture3-4.pdf)<br/>
+[第１回　ガイダンス、データの見える化（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture1.pdf)<br/>
+[第２回　統計の基本と用語（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture2.pdf)<br/>
+[第３－４回　プログラミングの基礎、自習（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture3-4.pdf)<br/>
 
 
 ### 補足資料
