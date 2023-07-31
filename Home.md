@@ -11,7 +11,6 @@
 
 [Googleアカウントとアンケートの作り方（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_google_enquete.pdf)<br/>
 [Excelの基本操作（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_basic_use.pdf)<br/>
-[Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_scatter.pdf)<br/>
 [Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_paiza_python.pdf)<br/>
 
 ### データ
@@ -40,6 +39,7 @@
 
 [分散分析計算用Excel（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_anova.xlsx)<br/>
 [Excelで都道府県ランキングのデータを加工する（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_todoran_format.pdf)<br/>
+[Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_excel_scatter.pdf)<br/>
 [Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_todoran.xlsx)<br/>
 
 <!-- [お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも] (https://github.com/nsaku/kait2023/raw/main/230803_okonomi.zip)<br/> -->
