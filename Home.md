@@ -16,8 +16,8 @@
 ### データ
 
 [身長データ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho.zip)<br/>
-<!-- [身長データ、基本統計量を計算したもの(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho2.zip)<br/> -->
-<!-- [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_toukei_image.zip)<br/> -->
+[身長データ、基本統計量を計算したもの(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho_kihon.zip)<br/>
+[統計に対するイメージ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_toukei_image.zip)<br/>
 
 ## 2日目 (8月2日）：検定のこれだけは
 
