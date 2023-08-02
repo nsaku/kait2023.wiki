@@ -41,7 +41,7 @@
 [Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_excel_scatter.pdf)<br/>
 [Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_todoran.xlsx)<br/>
 
-[お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも] (https://github.com/nsaku/kait2023/raw/main/230803_data_okonomi.zip)<br/>
+[お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも](https://github.com/nsaku/kait2023/raw/main/230803_data_okonomi.zip)<br/>
 [（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_metaboanalyst.pdf)<br/>
 <!-- [複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2022/raw/master/220804_convert.zip)<br/> -->
 
